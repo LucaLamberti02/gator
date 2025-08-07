@@ -1,0 +1,4 @@
+{
+  "db_url": "protocol://username:password@host:port/database?sslmode=disable"
+  
+}
